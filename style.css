@@ -391,7 +391,7 @@ body{
     width: 70vw;
     position: relative;
     left: 29%;
-    background-image: url(https://obys.agency/wp-content/uploads/2022/11/Showreel-2022-preview-1.jpg);
+    background-image: url(vid_bg.jpeg);
     background-size: cover;
     position: center;
 }
@@ -1516,6 +1516,14 @@ body{
 
     font-weight: 500;
     font-size: 3vw;
+
+}
+
+.underline h3{
+
+    padding-top: 2vw;
+    font-size: 3.6vw;
+    font-weight: 200;
 
 }
 
